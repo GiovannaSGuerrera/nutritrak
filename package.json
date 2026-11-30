@@ -20,7 +20,7 @@
     "db:migrate": "pnpm build && node apps/api/dist/migrate.js"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.1",
     "@typescript-eslint/parser": "^8.73.0",
