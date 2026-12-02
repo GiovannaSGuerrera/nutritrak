@@ -1,0 +1,16 @@
+{
+  "users": [],
+  "patients": [],
+  "assessments": [],
+  "appointments": [],
+  "goals": [],
+  "mealPlans": [],
+  "patientInvitations": [],
+  "patientPasswordResets": [],
+  "patientAccounts": [],
+  "workspaces": [],
+  "memberships": [],
+  "patientAssignments": [],
+  "workspaceInvitations": [],
+  "audit": []
+}
